@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-display: "Jost", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -26,13 +27,25 @@
   background: #F5F6F9;
 }
 
+html.dark ::-webkit-scrollbar-track {
+  background: #070D29;
+}
+
 ::-webkit-scrollbar-thumb {
   background: #A2A5B5;
   border-radius: 3px;
 }
 
+html.dark ::-webkit-scrollbar-thumb {
+  background: #27357D;
+}
+
 ::-webkit-scrollbar-thumb:hover {
   background: #0B144A;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4C63CE;
 }
 
 /* Subtle Brand-Navy Scrim for Hero Video Legibility */
@@ -52,4 +65,16 @@
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+/* Proteção contra arraste, seleção e salvamento rápido de imagens e vídeos */
+img,
+video {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  user-drag: none;
+  -webkit-touch-callout: none;
+  user-select: none;
 }

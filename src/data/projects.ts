@@ -26,10 +26,11 @@ export const BRAND_ASSETS = {
 };
 
 export const CONTACT_INFO = {
-  email: 'contato@rivasmonteiroconstrutora.com.br',
-  whatsappDisplay: '(81) 9976-6726',
+  email: 'contato@construtoraexemplo.com.br',
+  whatsappDisplay: '(81) 90000-0000',
+  whatsappNumber: '5581900000000',
   whatsappHref:
-    'https://wa.me/558199766726?text=Ol%C3%A1!%20Gostaria%20de%20receber%20informa%C3%A7%C3%B5es%20e%20valores%20do%20lan%C3%A7amento%20Priv%C3%AA%20C%C3%B3rdoba%20em%20Pau%20Amarelo.',
+    'https://wa.me/5581900000000?text=Ol%C3%A1!%20Gostaria%20de%20receber%20informa%C3%A7%C3%B5es%20e%20valores%20do%20lan%C3%A7amento%20Priv%C3%AA%20C%C3%B3rdoba%20em%20Pau%20Amarelo.',
   address: 'Rua Estados Unidos, nº 11 · Pau Amarelo · Paulista-PE',
 };
 
@@ -156,7 +157,7 @@ export const PROJECT_ENVIRONMENTS: EnvironmentItem[] = [
   },
   {
     id: 16,
-    title: 'Planta Baixa · Apt. 05 (52,11 m²)',
+    title: 'Planta Baixa · Apt. 05 (52,11\u00A0m²)',
     subtitle: 'Distribuição inteligente com 2 quartos, estar/jantar, cozinha, terraço e quintal',
     category: 'apartamento-modelo',
     categoryLabel: 'Apartamento Modelo',

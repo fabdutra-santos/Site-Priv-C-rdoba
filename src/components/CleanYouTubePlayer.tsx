@@ -268,6 +268,8 @@ export const CleanYouTubePlayer: React.FC<CleanYouTubePlayerProps> = ({
     <div
       onMouseMove={handleMouseMove}
       onMouseLeave={() => isPlaying && setShowControls(false)}
+      onContextMenu={(e) => e.preventDefault()}
+      onDragStart={(e) => e.preventDefault()}
       onClick={togglePlay}
       onDoubleClick={(e) => {
         e.stopPropagation();
@@ -288,9 +290,11 @@ export const CleanYouTubePlayer: React.FC<CleanYouTubePlayerProps> = ({
           autoPlay
           playsInline
           preload="auto"
+          draggable={false}
           controlsList="nodownload noplaybackrate noremoteplayback"
           disablePictureInPicture
           onContextMenu={(e) => e.preventDefault()}
+          onDragStart={(e) => e.preventDefault()}
           onLoadedMetadata={(e) => {
             const v = e.currentTarget;
             setDuration(v.duration || 0);
