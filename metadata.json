@@ -1,0 +1,8 @@
+{
+  "name": "Site Privê Córdoba",
+  "description": "Lançamento imobiliário Privê Córdoba na Rua Estados Unidos, nº 11, Pau Amarelo, Paulista-PE. Empreendimento da Rivas Monteiro Construtora com projeto de Anas Rivas Arquitetura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

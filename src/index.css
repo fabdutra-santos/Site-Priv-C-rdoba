@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Jost", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Jost", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-brand-navy: #0B144A;
+  --color-brand-navy-deep: #070D33;
+  --color-brand-navy-hover: #15226D;
+  --color-brand-charcoal: #36383D;
+  --color-brand-muted: #595A66;
+  --color-brand-canvas: #FFFFFF;
+  --color-brand-surface: #F5F6F9;
+  --color-brand-border: #DDE1EC;
+}
+
+/* Custom scrollbar aligned with Rivas Monteiro palette */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F6F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #A2A5B5;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0B144A;
+}
+
+/* Subtle Brand-Navy Scrim for Hero Video Legibility */
+.vignette-overlay {
+  background: radial-gradient(
+    circle at 35% 45%,
+    rgba(11, 20, 74, 0.08) 0%,
+    rgba(7, 13, 51, 0.52) 100%
+  );
+}
+
+/* Hide scrollbar for horizontal gallery thumbnail strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
